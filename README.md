@@ -1,5 +1,9 @@
 # MyRemote
 
+> 本仓库是 [tiiime/MyRemote](https://github.com/tiiime/MyRemote) 的非官方分支，遵循原项目的 [MIT 许可证](LICENSE)。感谢原作者 **tiiime** 和所有贡献者。
+>
+> **shensy1335** 在[微信语音增强版](https://github.com/shensy1335/MyRemote/tree/feat-wetype-input)中加入了微信输入法听写，支持在微信语音和 SenseVoice 之间切换，并优化了连续语音输入。当前 `main` 分支保留原版功能。
+
 把**小米蓝牙遥控器 2 Pro**变成 macOS 的媒体遥控器、离线语音输入设备和可编程按键面板。
 
 ![MyRemote](docs/ui-dashboard.png)
